@@ -15,13 +15,13 @@
     "test": "npm run build && node --test \"test/**/*.test.mjs\""
   },
   "dependencies": {
-    "isolated-vm": "^7.0.2",
+    "isolated-vm": "^7.0.3",
     "nats": "^2.29.2",
-    "pyodide": "^314.0.7"
+    "pyodide": "^314.0.8"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "allowScripts": {
     "isolated-vm": true
